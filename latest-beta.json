@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.57-beta",
-    "version_code":  82,
+    "version_name":  "0.1.58-beta",
+    "version_code":  83,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-13T21:07:08Z",
-    "release_notes":  "# iTV 0.1.57-beta\n\n- **TMDB-Suche** im Schnellmenü für Filme und Serien. Halte OK auf einem Cover gedrückt, ändere bei Bedarf den Suchtext und wähle den passenden Treffer. Erst „Zuordnen“ übernimmt Titel, Bilder und Metadaten. Die Zuordnung bleibt beim nächsten Katalogabgleich erhalten. Bei einer Episode gilt sie für die ganze Serie.\n- **Studio V2** zeigt links das Coverraster und rechts die Vorschau mit Logo, Metadaten und Beschreibung. Auf Wunsch wandert der Fokusrahmen durchs Raster.\n- **Big Screen First** zeigt den ausgewählten Titel als große Vorschau mit Kategorie und Position. Mit ↑ und ↓ wechselst du zwischen den gefilterten Kategorien. Die Ansicht ist für Filme, Serien und „Für dich“ verfügbar.\n- **Panorama** zeigt die Position neben der Kategorie und ordnet die Symbole für Favorit, Bookmark und Gesehen bei den Metadaten ein.\n- **Themes** lassen sich unter „Gestaltung“ getrennt für Filme, Serien und Live-TV speichern und auf eine andere Box übertragen. Die Film- und Serienthemes enthalten auch die Detailansicht. Im Schnellmenü wählst du mit ← und → ein gespeichertes Theme aus und lädst es mit OK.\n- **Schnellmenü** zeigt die verfügbaren Aktionen direkt an. Halte OK auf einem Cover oder einem Live-TV-Sender gedrückt.\n- **Wiedergabe** erkennt auch dann einen Stillstand, wenn der Player weiter „Wiedergabe“ meldet, die Position aber stehen bleibt.\n- **Server und Konten** verwenden bei neuen Serveradressen ohne Protokoll standardmäßig HTTPS. Gib bei Bedarf ausdrücklich `http://` an. iTV speichert den MDBList-Schlüssel verschlüsselt.\n\nBeim ersten Start sichert und aktualisiert iTV die bisherige Datenbank. Die automatische Android-Systemsicherung ist für iTV deaktiviert. Für einen Boxwechsel bitte beide Geräte auf denselben Stand bringen und die Übertragung in iTV unter „Einstellungen → Info“ verwenden.\n\nDie Beta gibt es für ARMv7 und ARM64 mit der bisherigen Beta-Signatur.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.57-beta",
+    "published_at":  "2026-12-17T21:26:59Z",
+    "release_notes":  "# iTV 0.1.58-beta\n\n## Raster-Fokus für Live-TV\n\nMit ↑ und ↓ gleitet der Rahmen von Sender zu Sender. Der Zoom folgt dem Rahmen, ohne dass die nächste Zeile vorher blau aufleuchtet. Am oberen und unteren Rand blätterst du eine ganze Seite weiter.\n\nHalte in der Senderliste **OK** gedrückt und wähle unter **Sender navigieren** mit ← oder → den **Raster-Fokus**. Du kannst diese Einstellung auch im Live-TV-Theme speichern.\n\n## Klassisches iTV-Intro\n\nBeim Kaltstart siehst du die 1,2 Sekunden lange Logoanimation, während iTV im Hintergrund lädt. Wenn du zur laufenden App zurückkehrst, startet das Intro nicht erneut.\n\nDie Beta gibt es für ARMv7 und ARM64 mit der bisherigen Beta-Signatur.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.58-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.57-beta/iTV-v0.1.57-beta-armeabi-v7a.apk",
-                                          "sha256":  "99542d408b600c90bca0f4fece46e54db1cf764083288057a745756d1b3032e1",
-                                          "size_bytes":  11569833
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.58-beta/iTV-v0.1.58-beta-armeabi-v7a.apk",
+                                          "sha256":  "b5e3501b82dffc71527f1c246dbb0801d74dd803b40a91507ea04009904f1a49",
+                                          "size_bytes":  11658958
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.57-beta/iTV-v0.1.57-beta-arm64-v8a.apk",
-                                        "sha256":  "a923958b4cae9a784d429f16c3c646ebdf29d6f2dfa5b91f2f2acf7bf9b0969d",
-                                        "size_bytes":  11801061
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.58-beta/iTV-v0.1.58-beta-arm64-v8a.apk",
+                                        "sha256":  "0f378170e7ce8a0fc282baf43752bc167eb5c50aa6f5816e67e97120bf623a6d",
+                                        "size_bytes":  11890186
                                     }
                   }
 }
