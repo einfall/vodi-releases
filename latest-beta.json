@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.58-beta",
-    "version_code":  83,
+    "version_name":  "0.1.59-beta",
+    "version_code":  84,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-17T21:26:59Z",
-    "release_notes":  "# iTV 0.1.58-beta\n\n## Raster-Fokus für Live-TV\n\nMit ↑ und ↓ gleitet der Rahmen von Sender zu Sender. Der Zoom folgt dem Rahmen, ohne dass die nächste Zeile vorher blau aufleuchtet. Am oberen und unteren Rand blätterst du eine ganze Seite weiter.\n\nHalte in der Senderliste **OK** gedrückt und wähle unter **Sender navigieren** mit ← oder → den **Raster-Fokus**. Du kannst diese Einstellung auch im Live-TV-Theme speichern.\n\n## Klassisches iTV-Intro\n\nBeim Kaltstart siehst du die 1,2 Sekunden lange Logoanimation, während iTV im Hintergrund lädt. Wenn du zur laufenden App zurückkehrst, startet das Intro nicht erneut.\n\nDie Beta gibt es für ARMv7 und ARM64 mit der bisherigen Beta-Signatur.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.58-beta",
+    "published_at":  "2026-12-18T19:34:44Z",
+    "release_notes":  "# iTV 0.1.59-beta\n\n## Neue Cast-Info\n\nWähle für dein Profil unter **Cast-Biografie** die Einstellung **Normal**. Damit öffnet sich die neue Cast-Info über der Detailseite. **Neu** öffnet weiterhin die ganzseitige Biografie.\n\nÖffne eine Person im Cast, um ihre Biografie, ihr Alter und ihre Bilder zu sehen. Unter **Filme**, **Serien** und bei vorhandenen Regiearbeiten auch **Regie** findest du die passenden Titel. Mit **OK** vergrößerst du ein Foto, mit **←** und **→** blätterst du weiter.\n\nÖffnest du aus der Filmografie einen Titel aus deiner Bibliothek, erscheint die gewohnte Detailansicht mit Hintergrund und Navigation. **Zurück** bringt dich zum ausgewählten Cover der Person.\n\n## Aus der Suche direkt zum Titel\n\nBei mehreren Filmfassungen helfen dir die Kennzeichnungen **4K** und **HD** bei der Auswahl. Filme und Serien öffnen sich direkt auf der Detailseite. Mit **Zurück** landest du wieder beim gewählten Suchtreffer.\n\n## Deine Position auf einen Blick\n\nIn **Studio V2** und auf der Detailseite siehst du die Position in der Kategorie, etwa **11/745**. Auch **Cast**, **Ähnliche Filme** und **Empfehlungen** zeigen den eigenen Zähler direkt neben der Überschrift.\n\nDie Schrift im Wiedergabebutton passt sich bei längeren Beschriftungen an. So bleibt die Zeit zum Fortsetzen auch in der kompakten Ansicht besser lesbar.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.59-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.58-beta/iTV-v0.1.58-beta-armeabi-v7a.apk",
-                                          "sha256":  "b5e3501b82dffc71527f1c246dbb0801d74dd803b40a91507ea04009904f1a49",
-                                          "size_bytes":  11658958
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.59-beta/iTV-v0.1.59-beta-armeabi-v7a.apk",
+                                          "sha256":  "e103727e65d0518bf5e8d87bab09aece265ca5664342baafef481c0d52a8e8d0",
+                                          "size_bytes":  11691726
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.58-beta/iTV-v0.1.58-beta-arm64-v8a.apk",
-                                        "sha256":  "0f378170e7ce8a0fc282baf43752bc167eb5c50aa6f5816e67e97120bf623a6d",
-                                        "size_bytes":  11890186
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.59-beta/iTV-v0.1.59-beta-arm64-v8a.apk",
+                                        "sha256":  "a5dfdf9e7dc165cc00816a93682342122e19693a6b491a01f377746da2d1d287",
+                                        "size_bytes":  11922954
                                     }
                   }
 }
