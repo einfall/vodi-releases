@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.61-beta",
-    "version_code":  86,
+    "version_name":  "0.1.62-beta",
+    "version_code":  87,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-21T17:12:36Z",
-    "release_notes":  "# iTV 0.1.61-beta\n\n## Bilder für Home Assistant\n\nMit der Integration [Android TV – MediaSession \u0026 Remote](https://github.com/einfall/ha-android-media-session) kannst du jetzt zwei Bilder zur laufenden Wiedergabe in Home Assistant anzeigen.\n\n- **Live-TV und TV-Archiv** zeigen das Senderlogo und, sofern verfügbar, das Bild der aktuellen Sendung. Im Live-TV wird die Wiedergabe im Vollbild erfasst.\n- **Filme und Serien** liefern das Cover und ein separates Hintergrundbild. Bei Serien siehst du auch Staffel und Folge.\n\nFür dein Dashboard kannst du die Bildentitäten **Senderlogo oder Cover** und **Sendungsbild oder Hintergrund** getrennt verwenden. Fehlt das Sendungsbild, zeigt der Mediaplayer das Senderlogo, sofern eines vorhanden ist.\n\nBeim Wechsel aktualisiert iTV die Bilder. Beim Beenden der Wiedergabe entfernt iTV die Bilddatei. Vorschauen bleiben ausgeblendet. Die Integration liest die Vorschaubilder lokal über ADB. Die Datei enthält keine Stream-Adressen oder Zugangsdaten.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.61-beta",
+    "published_at":  "2026-12-21T23:29:41Z",
+    "release_notes":  "# iTV 0.1.62-beta\n\n## Zuletzt geschaut\n\nWähle unter **Filme** oder **Serien** in der Kategorienleiste **Sortierung** und drücke OK, bis **Last Seen** erscheint. Der zuletzt geschaute Titel steht oben. Bei Serien zählt die jüngste Wiedergabe einer Folge aus einer beliebigen Staffel. Auch angefangene Titel mit gespeichertem Fortschritt zählen. Titel ohne Wiedergabeverlauf stehen dahinter.\n\n## Bookmarks und Profile\n\n- Beim ersten Öffnen der **Bookmarks** ist **BAdded** aktiv. Damit stehen die zuletzt gesetzten Lesezeichen oben. **Added** sortiert nach dem Zeitpunkt, zu dem der Anbieter den Titel hinzugefügt hat.\n- **BAdded** ist bei Filmen und Serien nur in den Bookmarks auswählbar. Für Bookmarks und die übrigen Kategorien merkt sich jedes Profil die Sortierung getrennt, jeweils für Filme und Serien.\n- iTV merkt sich die letzte Kategorie pro Profil, auch **Alle** und **Bookmarks**. Unter **Einstellungen → Gestaltung → Kategorien** kannst du das für Filme und Serien getrennt ein- und ausschalten.\n\n## Serien und Kategorien\n\n- Die Staffelansicht zeigt zweistellige Staffelnummern und, sofern bei TMDB verfügbar, die Gesamtzahl der Folgen. Sind neun von zehn Folgen verfügbar und alle neun gesehen, bleibt die Serie unter **Weiterschauen**.\n- Beim Sync von Filmen und Serien gleicht iTV Kategorien mit dem Anbieter ab. Umbenennungen und entfernte Kategorien werden berücksichtigt. Neue DE-Kategorien werden standardmäßig ausgewählt. Das lässt sich unter **Einstellungen → Kategorien** abschalten.\n- Fehlt beim Aktualisieren eine Kategorie, kannst du die aktuelle Auswahl direkt im Dialog anpassen.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.62-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.61-beta/iTV-v0.1.61-beta-armeabi-v7a.apk",
-                                          "sha256":  "ee4844cb28e2d6bd9a25e0dd3e1f48cdd4818c71f77d801bf8adeb3b20c1b2b6",
-                                          "size_bytes":  11740878
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.62-beta/iTV-v0.1.62-beta-armeabi-v7a.apk",
+                                          "sha256":  "6c746d4e6bff74cfbd0bfcfaf9190f0216c86928f5e9df1b02c0b7eec33ddbf4",
+                                          "size_bytes":  11773646
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.61-beta/iTV-v0.1.61-beta-arm64-v8a.apk",
-                                        "sha256":  "10375d642b8b42b57ed97ab1a1cbea9c327444d07b0c559a868f572108cf43cd",
-                                        "size_bytes":  11972106
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.62-beta/iTV-v0.1.62-beta-arm64-v8a.apk",
+                                        "sha256":  "7e5e1022cd5a1f4ee0d8001e72e8ea5b61891e4046c7b188f693db638d3d5033",
+                                        "size_bytes":  12004874
                                     }
                   }
 }
