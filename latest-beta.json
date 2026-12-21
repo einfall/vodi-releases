@@ -2,21 +2,21 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.60-beta",
-    "version_code":  85,
+    "version_name":  "0.1.61-beta",
+    "version_code":  86,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-19T21:46:35Z",
-    "release_notes":  "# iTV 0.1.60-beta\n\n## Mein Sehprofil\n\nÖffne **Mein Sehprofil** unter **Für dich**. Die Übersicht zeigt für dein Profil die Sehzeit, die Anzahl der Filme, Serien und Folgen sowie deine häufigsten Genres. Wähle zwischen **7 Tage**, **30 Tage**, **Dieses Jahr** und **Gesamt**. Schätzungen aus vorhandenen Laufzeiten sind gekennzeichnet.\n\nWähle ein Genre, um passende ungesehene Titel aus deiner Mediathek zu entdecken. Mit **Neu würfeln** erhältst du einen weiteren Vorschlag. Im Tab **Rückblick** kannst du durch die Wochen blättern und einzelne Tage ansehen.\n\n## Medienanzeige für Android TV\n\niTV übermittelt bei der Wiedergabe Titel, Cover und Wiedergabestatus an die Android-Mediensitzung. Bei Serien kommen Staffel und Folge hinzu. Im Live-TV-Vollbild erhält Android den Sender, sein Logo und bei vorhandenen Programmdaten die laufende Sendung. Beim Sendungswechsel aktualisiert sich der Titel automatisch.\n\nKompatible Mediencontroller können die Wiedergabe pausieren und fortsetzen. Vorschauen bleiben ausgeblendet. Welche Angaben ein externer Dienst anzeigt, hängt von seiner Unterstützung für Android-Mediensitzungen ab.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.60-beta",
+    "published_at":  "2026-12-21T17:12:36Z",
+    "release_notes":  "# iTV 0.1.61-beta\n\n## Bilder für Home Assistant\n\nMit der Integration [Android TV – MediaSession \u0026 Remote](https://github.com/einfall/ha-android-media-session) kannst du jetzt zwei Bilder zur laufenden Wiedergabe in Home Assistant anzeigen.\n\n- **Live-TV und TV-Archiv** zeigen das Senderlogo und, sofern verfügbar, das Bild der aktuellen Sendung. Im Live-TV wird die Wiedergabe im Vollbild erfasst.\n- **Filme und Serien** liefern das Cover und ein separates Hintergrundbild. Bei Serien siehst du auch Staffel und Folge.\n\nFür dein Dashboard kannst du die Bildentitäten **Senderlogo oder Cover** und **Sendungsbild oder Hintergrund** getrennt verwenden. Fehlt das Sendungsbild, zeigt der Mediaplayer das Senderlogo, sofern eines vorhanden ist.\n\nBeim Wechsel aktualisiert iTV die Bilder. Beim Beenden der Wiedergabe entfernt iTV die Bilddatei. Vorschauen bleiben ausgeblendet. Die Integration liest die Vorschaubilder lokal über ADB. Die Datei enthält keine Stream-Adressen oder Zugangsdaten.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.61-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.60-beta/iTV-v0.1.60-beta-armeabi-v7a.apk",
-                                          "sha256":  "57e0ed6d9a837de5ffb19f44df304a8f5ac585f2c10e5ccd5c2a079fd6aa62e8",
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.61-beta/iTV-v0.1.61-beta-armeabi-v7a.apk",
+                                          "sha256":  "ee4844cb28e2d6bd9a25e0dd3e1f48cdd4818c71f77d801bf8adeb3b20c1b2b6",
                                           "size_bytes":  11740878
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.60-beta/iTV-v0.1.60-beta-arm64-v8a.apk",
-                                        "sha256":  "30d21838f5364791578bdb2bbc0663659564779f67c8c9c3727fb8005ea2b6b2",
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.61-beta/iTV-v0.1.61-beta-arm64-v8a.apk",
+                                        "sha256":  "10375d642b8b42b57ed97ab1a1cbea9c327444d07b0c559a868f572108cf43cd",
                                         "size_bytes":  11972106
                                     }
                   }
