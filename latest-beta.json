@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.62-beta",
-    "version_code":  87,
+    "version_name":  "0.1.63-beta",
+    "version_code":  88,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-21T23:29:41Z",
-    "release_notes":  "# iTV 0.1.62-beta\n\n## Zuletzt geschaut\n\nWähle unter **Filme** oder **Serien** in der Kategorienleiste **Sortierung** und drücke OK, bis **Last Seen** erscheint. Der zuletzt geschaute Titel steht oben. Bei Serien zählt die jüngste Wiedergabe einer Folge aus einer beliebigen Staffel. Auch angefangene Titel mit gespeichertem Fortschritt zählen. Titel ohne Wiedergabeverlauf stehen dahinter.\n\n## Bookmarks und Profile\n\n- Beim ersten Öffnen der **Bookmarks** ist **BAdded** aktiv. Damit stehen die zuletzt gesetzten Lesezeichen oben. **Added** sortiert nach dem Zeitpunkt, zu dem der Anbieter den Titel hinzugefügt hat.\n- **BAdded** ist bei Filmen und Serien nur in den Bookmarks auswählbar. Für Bookmarks und die übrigen Kategorien merkt sich jedes Profil die Sortierung getrennt, jeweils für Filme und Serien.\n- iTV merkt sich die letzte Kategorie pro Profil, auch **Alle** und **Bookmarks**. Unter **Einstellungen → Gestaltung → Kategorien** kannst du das für Filme und Serien getrennt ein- und ausschalten.\n\n## Serien und Kategorien\n\n- Die Staffelansicht zeigt zweistellige Staffelnummern und, sofern bei TMDB verfügbar, die Gesamtzahl der Folgen. Sind neun von zehn Folgen verfügbar und alle neun gesehen, bleibt die Serie unter **Weiterschauen**.\n- Beim Sync von Filmen und Serien gleicht iTV Kategorien mit dem Anbieter ab. Umbenennungen und entfernte Kategorien werden berücksichtigt. Neue DE-Kategorien werden standardmäßig ausgewählt. Das lässt sich unter **Einstellungen → Kategorien** abschalten.\n- Fehlt beim Aktualisieren eine Kategorie, kannst du die aktuelle Auswahl direkt im Dialog anpassen.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.62-beta",
+    "published_at":  "2026-12-22T19:20:43Z",
+    "release_notes":  "# iTV 0.1.63-beta\n\n## Serien und Themes\n\n- In **Coverinfo** zeigen Punkte unter der Episodenzahl, welche Folgen du gesehen hast (grün), angefangen hast (gelb) oder noch schauen kannst (grau). Ein leerer Ring steht für eine fehlende Folge, wenn die Staffelgröße bekannt ist.\n- In **Coverinfo** und **Posterliste** sitzt das Serienlogo mittig zwischen dem linken Bildschirmrand und der Topbar. Kategorie und Listenposition entfallen in beiden Detailansichten.\n- Halte **OK** gedrückt, um das Schnellmenü zu öffnen. Der Theme-Name steht jetzt auf einer eigenen Zeile. Mit **Links/Rechts** blätterst du durch die gespeicherten Themes, **OK** lädt die Auswahl. **Zurück** behält dein bisheriges Theme.\n- Unter **Einstellungen → Gestaltung → Farben** kannst du eine eigene Flächenfarbe wählen oder mit **Aus Theme** zur Farbpalette zurückkehren.\n\n## Kategorien und Synchronisierung\n\n- Nach einer Aktualisierung siehst du neue, umbenannte und entfernte Kategorien. Unter **Einstellungen → Kategorien → Änderungsverlauf** findest du die Änderungen der letzten 30 Tage für den ausgewählten Server.\n- Fehlen ungewöhnlich viele Kategorien, prüft iTV die Liste erneut. Mit **Behalten** kannst du die Aktualisierung überspringen, wenn weiterhin Kategorien fehlen.\n- Bei deaktiviertem **MDBList** oder **Simkl** verschwinden die zugehörigen Symbole aus den Film- und Serienkategorien und die Listen von der Startseite.\n- Bei der Aktualisierung einer einzelnen Xtream-Kategorie prüft iTV unvollständige Antworten anhand der Gesamtliste, bevor Titel entfernt werden.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.63-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.62-beta/iTV-v0.1.62-beta-armeabi-v7a.apk",
-                                          "sha256":  "6c746d4e6bff74cfbd0bfcfaf9190f0216c86928f5e9df1b02c0b7eec33ddbf4",
-                                          "size_bytes":  11773646
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.63-beta/iTV-v0.1.63-beta-armeabi-v7a.apk",
+                                          "sha256":  "af2741e41a60d78513a6f2d2277fbaab4b2a629191e9eef13929345490f0473e",
+                                          "size_bytes":  11806414
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.62-beta/iTV-v0.1.62-beta-arm64-v8a.apk",
-                                        "sha256":  "7e5e1022cd5a1f4ee0d8001e72e8ea5b61891e4046c7b188f693db638d3d5033",
-                                        "size_bytes":  12004874
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.63-beta/iTV-v0.1.63-beta-arm64-v8a.apk",
+                                        "sha256":  "a99efb3403ed66bcd1b16162b72e08bcbdea16b66babe65264d1dabfeebf1b95",
+                                        "size_bytes":  12037642
                                     }
                   }
 }
