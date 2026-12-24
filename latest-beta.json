@@ -2,21 +2,21 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.64-beta",
-    "version_code":  89,
+    "version_name":  "0.1.65-beta",
+    "version_code":  90,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-23T18:11:36Z",
-    "release_notes":  "# iTV 0.1.64-beta\n\n## Neuer TV-Guide\n\n- In **Live-TV** kannst du jetzt zwischen **Senderliste** und **TV-Guide** wechseln. Der Schalter sitzt in beiden Ansichten rechts neben Kategorie und Senderposition. iTV merkt sich die Auswahl für jedes Profil.\n- Der Guide zeigt bis zu acht Sender und drei Stunden Programm auf einen Blick. Oben siehst du die ausgewählte Sendung mit Bild, Beschreibung und Sendezeit, rechts läuft die Live-Vorschau weiter.\n- Die rote Zeitlinie markiert die aktuelle Uhrzeit. Blaue Balken zeigen den Fortschritt der laufenden Sendungen. Der optionale unscharfe Senderhintergrund bleibt erhalten.\n\n## Bedienung mit der Fernbedienung\n\n- Vom ersten Sender gelangst du mit **Hoch** zum Ansichtsschalter. Mit **Links/Rechts** wählst du die Ansicht, mit **OK** bestätigst du. Von jedem Sender aus kannst du auch **OK** gedrückt halten und **Zum TV-Guide** oder **Zur Senderliste** wählen.\n- Mit **Hoch/Runter** wechselst du den Sender, mit **Links/Rechts** blätterst du durch die Sendungen. **Zurück** bringt dich vom späteren Programm zur aktuellen Uhrzeit.\n- Mit **OK** auf einer künftigen Sendung setzt oder entfernst du einen Programm-Timer.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.64-beta",
+    "published_at":  "2026-12-24T13:38:23Z",
+    "release_notes":  "# iTV 0.1.65-beta\n\n## Neue Topbar im Google-TV-Stil\n\nUnter **Einstellungen → Gestaltung → Topbar → Topbar Theme → Google TV** kannst du die neue mittige Leiste auswählen. Dein bisheriges Design bleibt beim Update erhalten.\n\nLinks steht dein Profilbild. In der Mitte findest du die Suche, Startseite, Filme, Serien und Live-TV. Sync und Einstellungen bilden rechts eine eigene Gruppe. Mit **Links/Rechts** wechselst du zwischen allen Einträgen, mit **OK** öffnest du die Auswahl.\n\n## TV-Guide und Live-TV\n\n- Kurze Sendungen zeigen in schmalen Feldern ihre Dauer an. **5′** bedeutet fünf Minuten. Wählst du die Sendung aus, erscheinen oben Titel und Sendezeit.\n- Pfeile kennzeichnen angeschnittene Sendungen am Rand. Ein waagerechter Strich markiert eine kurze Lücke in den Programmdaten.\n- Die Live-TV-Infobar zeigt vor dem Sendernamen die aktuelle Uhrzeit. Die Startzeit der Sendung steht weiterhin vor ihrem Titel.\n\nDie Beta ist für ARMv7 und ARM64 mit der bisherigen Beta-Signatur verfügbar.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.65-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.64-beta/iTV-v0.1.64-beta-armeabi-v7a.apk",
-                                          "sha256":  "e51b0662858029605483f752672b26e709be02be9c0b4b471b5c8ea5ef2888b3",
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.65-beta/iTV-v0.1.65-beta-armeabi-v7a.apk",
+                                          "sha256":  "3de1a911ab5e9fe56086d02b73e11892a6667b4fac613b2b9234919b61667f32",
                                           "size_bytes":  11839182
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.64-beta/iTV-v0.1.64-beta-arm64-v8a.apk",
-                                        "sha256":  "4fa72d0e034bdcf977e3d805ef36041b115e0c8b46908bfa08e4e8e041a7f8a0",
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.65-beta/iTV-v0.1.65-beta-arm64-v8a.apk",
+                                        "sha256":  "7603d4e0063f4233251de8681f24791abe558dad588e5f917a7335bae937e4fc",
                                         "size_bytes":  12070410
                                     }
                   }
