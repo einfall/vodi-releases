@@ -2,21 +2,21 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.66-beta",
-    "version_code":  91,
+    "version_name":  "0.1.67-beta",
+    "version_code":  92,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-24T14:15:15Z",
-    "release_notes":  "# iTV 0.1.66-beta\n\n## Kompakte Fortschrittsanzeige in der Topbar\n\nBeim Aktualisieren bleiben die Navigation und das Zahnrad frei. Die Statusanzeige nutzt den verfügbaren Platz rechts neben der Navigation.\n\n- Ein kleiner Ring zeigt den Fortschritt zusammen mit **Filme 10 %** oder **Serien 100 %** an.\n- Bei einem einzelnen Auftrag entfällt die Angabe „1/1“. Bei mehreren Aufträgen siehst du die Position in der Warteschlange, etwa **2/4**.\n- Wenn der Platz knapp wird, entfällt die Beschriftung. Fortschritt, Verbindungsstatus und Uhrzeit bleiben sichtbar.\n\nDie Änderung ist automatisch aktiv. Deine bisherigen Einstellungen bleiben erhalten.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.66-beta",
+    "published_at":  "2026-12-26T09:47:59Z",
+    "release_notes":  "# iTV 0.1.67-beta\n\n## Google-TV-Topbar\n\nDie hellblaue Markierung zeigt, welchen Tab du gerade mit der Fernbedienung steuerst. Wechselst du zu den Inhalten, bleibt der geöffnete Bereich dezent markiert. Die Leiste wird durchsichtiger und der Hintergrund leicht weichgezeichnet. Die Tabs bleiben dabei an ihrer Position.\n\n## Studio V2 für Filme und Serien\n\n- Titel ohne Logo nutzen die volle Breite der Beschreibung und bei Bedarf eine zweite Zeile.\n- Die Bildmitte bleibt bei Hintergrundbildern und Trailern klar. Nur links bei den Covern und unten beim Titel blendet die Vorschau weich aus.\n\nBeide Änderungen sind in der jeweiligen Ansicht automatisch aktiv. Deine bisherigen Einstellungen bleiben erhalten.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.67-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.66-beta/iTV-v0.1.66-beta-armeabi-v7a.apk",
-                                          "sha256":  "0c7d513235bfe57408012fbae4cc52e285b6bc444184e9c373280ac040b65fac",
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.67-beta/iTV-v0.1.67-beta-armeabi-v7a.apk",
+                                          "sha256":  "acadb6246a1544deb450ba281ec0c2df87cd4846d09c49d8dbbe8c1f1301a881",
                                           "size_bytes":  11839182
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.66-beta/iTV-v0.1.66-beta-arm64-v8a.apk",
-                                        "sha256":  "5e4d2573517e8fafe3199700e4216ab3bcc0f06779165199950d3365838356a8",
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.67-beta/iTV-v0.1.67-beta-arm64-v8a.apk",
+                                        "sha256":  "6cbcc49a1157fe3566301c5d6af113a15cc3aa9ccd20953e8db1810a0718411f",
                                         "size_bytes":  12070410
                                     }
                   }
