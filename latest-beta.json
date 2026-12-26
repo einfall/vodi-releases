@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.67-beta",
-    "version_code":  92,
+    "version_name":  "0.1.68-beta",
+    "version_code":  93,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-26T09:47:59Z",
-    "release_notes":  "# iTV 0.1.67-beta\n\n## Google-TV-Topbar\n\nDie hellblaue Markierung zeigt, welchen Tab du gerade mit der Fernbedienung steuerst. Wechselst du zu den Inhalten, bleibt der geöffnete Bereich dezent markiert. Die Leiste wird durchsichtiger und der Hintergrund leicht weichgezeichnet. Die Tabs bleiben dabei an ihrer Position.\n\n## Studio V2 für Filme und Serien\n\n- Titel ohne Logo nutzen die volle Breite der Beschreibung und bei Bedarf eine zweite Zeile.\n- Die Bildmitte bleibt bei Hintergrundbildern und Trailern klar. Nur links bei den Covern und unten beim Titel blendet die Vorschau weich aus.\n\nBeide Änderungen sind in der jeweiligen Ansicht automatisch aktiv. Deine bisherigen Einstellungen bleiben erhalten.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.67-beta",
+    "published_at":  "2026-12-26T18:47:11Z",
+    "release_notes":  "# iTV 0.1.68-beta\n\n## X-Ray bei Pause\n\nPausiere einen Film oder eine Serienfolge, um zu sehen, wer gerade im Bild ist. X-Ray zeigt erkannte Personen mit Foto, Name und Rolle. Bei unsicherer Zuordnung erscheint die Besetzung des Films oder der Folge.\n\n- Die IMDb-Inhaltshinweise bleiben oben links sichtbar. Direkt darunter erscheinen bis zu vier Personen in kompakten, halbtransparenten Zeilen.\n- Mit ↓ wechselst du in die Liste. Wähle eine Person mit ↑ oder ↓ aus und öffne mit OK die Biografie. Zurück führt zum Standbild.\n- Ohne ausgewählte Person setzt OK die Wiedergabe fort.\n\nDer Vergleich läuft auf deinem Gerät. Das Standbild bleibt im Arbeitsspeicher und wird nicht hochgeladen. Für Besetzung und Porträts benötigt iTV eine TMDB-Zuordnung und Internetzugang. X-Ray funktioniert auch ohne Jellyfin. Die erste Erkennung kann einige Sekunden dauern.\n\nX-Ray ist standardmäßig aktiv. Du kannst es pro Profil unter **Einstellungen → Gestaltung → Player → X-Ray bei Pause** ausschalten.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.68-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.67-beta/iTV-v0.1.67-beta-armeabi-v7a.apk",
-                                          "sha256":  "acadb6246a1544deb450ba281ec0c2df87cd4846d09c49d8dbbe8c1f1301a881",
-                                          "size_bytes":  11839182
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.68-beta/iTV-v0.1.68-beta-armeabi-v7a.apk",
+                                          "sha256":  "904db1f4ce4f0596d5c0ba062951b5243501c136e9dd24b8dd9ec240abb54b9d",
+                                          "size_bytes":  35377129
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.67-beta/iTV-v0.1.67-beta-arm64-v8a.apk",
-                                        "sha256":  "6cbcc49a1157fe3566301c5d6af113a15cc3aa9ccd20953e8db1810a0718411f",
-                                        "size_bytes":  12070410
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.68-beta/iTV-v0.1.68-beta-arm64-v8a.apk",
+                                        "sha256":  "e6dfd9b04ade7d25c332e4d33d3f47b140136b15a938e7296c45c5a90f5b6a5c",
+                                        "size_bytes":  40589089
                                     }
                   }
 }
