@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.68-beta",
-    "version_code":  93,
+    "version_name":  "0.1.69-beta",
+    "version_code":  94,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-26T18:47:11Z",
-    "release_notes":  "# iTV 0.1.68-beta\n\n## X-Ray bei Pause\n\nPausiere einen Film oder eine Serienfolge, um zu sehen, wer gerade im Bild ist. X-Ray zeigt erkannte Personen mit Foto, Name und Rolle. Bei unsicherer Zuordnung erscheint die Besetzung des Films oder der Folge.\n\n- Die IMDb-Inhaltshinweise bleiben oben links sichtbar. Direkt darunter erscheinen bis zu vier Personen in kompakten, halbtransparenten Zeilen.\n- Mit ↓ wechselst du in die Liste. Wähle eine Person mit ↑ oder ↓ aus und öffne mit OK die Biografie. Zurück führt zum Standbild.\n- Ohne ausgewählte Person setzt OK die Wiedergabe fort.\n\nDer Vergleich läuft auf deinem Gerät. Das Standbild bleibt im Arbeitsspeicher und wird nicht hochgeladen. Für Besetzung und Porträts benötigt iTV eine TMDB-Zuordnung und Internetzugang. X-Ray funktioniert auch ohne Jellyfin. Die erste Erkennung kann einige Sekunden dauern.\n\nX-Ray ist standardmäßig aktiv. Du kannst es pro Profil unter **Einstellungen → Gestaltung → Player → X-Ray bei Pause** ausschalten.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.68-beta",
+    "published_at":  "2026-12-27T14:01:35Z",
+    "release_notes":  "# iTV 0.1.69-beta\n\n## Themes direkt in den Kategorien wechseln\n\nÜber den Anbieter-Symbolen findest du jetzt die Theme-Auswahl für Filme und Serien. Mit ↑ gelangst du zur Auswahl. Blättere mit ← und → durch deine Themes und lade das gewünschte Theme mit OK. Deine Kategorie bleibt ausgewählt.\n\nBei einer Neuinstallation starten Filme mit **Panorama mit Raster** und der Detailansicht **Modern**. Serien starten mit **Studio 2 mit Raster** und der **Posterliste**. Fünf Film-Themes und drei Serien-Themes stehen zum Anpassen bereit. Beim Update bleiben deine bisherigen Einstellungen und Themes erhalten.\n\n## Staffeljahr und Sendetermine\n\nIn der Posterliste steht das Erscheinungsjahr der Staffel neben der Gesamtzahl der Folgen, sofern TMDB das Jahr liefert. Aktiviere unter **Gestaltung → Serien** die Option **Serientermine anzeigen**, um auch fehlende Folgen mit ihrem Erstausstrahlungstermin zu sehen. Diese Folgen sind ausgegraut und lassen sich noch nicht abspielen.\n\n## X-Ray bei Pause\n\nDas Pausensymbol bleibt sichtbar, während X-Ray die Besetzung zeigt. Mit OK oder Zurück setzt du die Wiedergabe fort. Erst ↑ oder ↓ aktiviert die Personenauswahl. OK öffnet dann die Biografie. Mit Zurück schließt du die Biografie und bleibst beim pausierten Bild.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.69-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.68-beta/iTV-v0.1.68-beta-armeabi-v7a.apk",
-                                          "sha256":  "904db1f4ce4f0596d5c0ba062951b5243501c136e9dd24b8dd9ec240abb54b9d",
-                                          "size_bytes":  35377129
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.69-beta/iTV-v0.1.69-beta-armeabi-v7a.apk",
+                                          "sha256":  "694dba7c49d094ada3179b6ac277693578e441bb1e4a47f89f7b795829e4d812",
+                                          "size_bytes":  35393681
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.68-beta/iTV-v0.1.68-beta-arm64-v8a.apk",
-                                        "sha256":  "e6dfd9b04ade7d25c332e4d33d3f47b140136b15a938e7296c45c5a90f5b6a5c",
-                                        "size_bytes":  40589089
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.69-beta/iTV-v0.1.69-beta-arm64-v8a.apk",
+                                        "sha256":  "196c9199fb78f3a6fe863abad1ab654f8c402d1d888d304c6443a4510deadde2",
+                                        "size_bytes":  40605641
                                     }
                   }
 }
