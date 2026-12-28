@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.69-beta",
-    "version_code":  94,
+    "version_name":  "0.1.70-beta",
+    "version_code":  95,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-27T14:01:35Z",
-    "release_notes":  "# iTV 0.1.69-beta\n\n## Themes direkt in den Kategorien wechseln\n\nÜber den Anbieter-Symbolen findest du jetzt die Theme-Auswahl für Filme und Serien. Mit ↑ gelangst du zur Auswahl. Blättere mit ← und → durch deine Themes und lade das gewünschte Theme mit OK. Deine Kategorie bleibt ausgewählt.\n\nBei einer Neuinstallation starten Filme mit **Panorama mit Raster** und der Detailansicht **Modern**. Serien starten mit **Studio 2 mit Raster** und der **Posterliste**. Fünf Film-Themes und drei Serien-Themes stehen zum Anpassen bereit. Beim Update bleiben deine bisherigen Einstellungen und Themes erhalten.\n\n## Staffeljahr und Sendetermine\n\nIn der Posterliste steht das Erscheinungsjahr der Staffel neben der Gesamtzahl der Folgen, sofern TMDB das Jahr liefert. Aktiviere unter **Gestaltung → Serien** die Option **Serientermine anzeigen**, um auch fehlende Folgen mit ihrem Erstausstrahlungstermin zu sehen. Diese Folgen sind ausgegraut und lassen sich noch nicht abspielen.\n\n## X-Ray bei Pause\n\nDas Pausensymbol bleibt sichtbar, während X-Ray die Besetzung zeigt. Mit OK oder Zurück setzt du die Wiedergabe fort. Erst ↑ oder ↓ aktiviert die Personenauswahl. OK öffnet dann die Biografie. Mit Zurück schließt du die Biografie und bleibst beim pausierten Bild.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.69-beta",
+    "published_at":  "2026-12-28T14:59:30Z",
+    "release_notes":  "# iTV 0.1.70-beta\n\n## Episodenkarten für Serien\n\nDie neue Detailansicht zeigt bis zu drei vollständige Episodenkarten nebeneinander. Beim Blättern gleitet die gewählte Folge in die Mitte. Am Anfang und Ende der Staffel bleibt die Reihe am Rand stehen. Die Punkte darunter zeigen deine Position. Unter den Bildern der Besetzung stehen jetzt auch die Rollennamen, sofern sie verfügbar sind.\n\n## Detailansicht mit der Fernbedienung wechseln\n\nHalte **OK** auf einem Seriencover oder in einer geöffneten Serie gedrückt. Wähle mit **←** und **→** die gewünschte Detailansicht und bestätige mit **OK**. In der geöffneten Serie bleiben Staffel und Folge ausgewählt. Mit **Zurück** verwirfst du die Auswahl.\n\n## Sanftere Übergänge\n\nIn der **Posterliste** blenden Bild und Beschreibung beim Wechsel der Folge sanft über. Das bisherige Bild bleibt sichtbar, während das nächste lädt. Auch der Wechsel zwischen den Hauptbereichen ist animiert.\n\nDie Episodenkarten nutzen den ganzen Bildschirm mit einem eigenen Hintergrund. In der Google-TV-Navigation hat die Uhr mehr Abstand zum rechten Rand.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.70-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.69-beta/iTV-v0.1.69-beta-armeabi-v7a.apk",
-                                          "sha256":  "694dba7c49d094ada3179b6ac277693578e441bb1e4a47f89f7b795829e4d812",
-                                          "size_bytes":  35393681
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.70-beta/iTV-v0.1.70-beta-armeabi-v7a.apk",
+                                          "sha256":  "8a31b58dd97d8fec42ede309631c4449e3d328efc05a3c94285c5422f7971230",
+                                          "size_bytes":  35410285
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.69-beta/iTV-v0.1.69-beta-arm64-v8a.apk",
-                                        "sha256":  "196c9199fb78f3a6fe863abad1ab654f8c402d1d888d304c6443a4510deadde2",
-                                        "size_bytes":  40605641
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.70-beta/iTV-v0.1.70-beta-arm64-v8a.apk",
+                                        "sha256":  "f2f9813686846c26ad6b5c035a8c3ffda45858d9985fcaac21b0f404cd1f4894",
+                                        "size_bytes":  40622245
                                     }
                   }
 }
