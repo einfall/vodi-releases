@@ -2,21 +2,21 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.71-beta",
-    "version_code":  96,
+    "version_name":  "0.1.72-beta",
+    "version_code":  97,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-31T14:46:21Z",
-    "release_notes":  "# iTV 0.1.71-beta\n\n## Fire TV erkennt die passenden Speicherlimits\n\nUnter **Einstellungen → Zwischenspeicher → Fire-TV-Limits** wählst du mit **←** und **→** zwischen **Automatisch**, **An** und **Aus**. Die Automatik aktiviert die Limits auf Fire-TV-Geräten. Deine Auswahl gilt für alle Profile auf diesem Gerät.\n\nMit aktiven Limits nutzt iTV bis zu 12 MB für den Bild-Cache und lädt weniger Bilder gleichzeitig. Bei knappem Speicher setzt die automatische Trailervorschau aus. Der Trailerplayer gibt nach acht Sekunden ohne Nutzung Speicher frei. Die Korrektur für Trailer mit Ton, aber ohne Bild bleibt auf Fire TV in allen drei Modi aktiv.\n\n## Schnellerer Start bei großen Mediatheken\n\nBeim Zurücksetzen der „Neu“-Markierungen und Speichern des Wiedergabefortschritts entfallen unnötige Änderungen am Suchindex. Das verkürzt insbesondere auf TV-Sticks die Wartezeit beim Aktualisieren der Filmliste.\n\n## Einrichtung per QR-Code\n\nAuf dem Handy kannst du den Fortschritt der ersten Synchronisierung verfolgen, nach einem Verbindungsabbruch den Status erneut prüfen oder die Einrichtung abschließen, während der Abgleich im Hintergrund weiterläuft.\n\n## Darstellung\n\nBei Neuinstallationen ist die Google-TV-Leiste voreingestellt. Bestehende Einstellungen bleiben erhalten. iTV liefert außerdem ein angepasstes App-Symbol für TV-Geräte. Fire OS kann die bisherige Kachel nach einem Update zwischenspeichern.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.71-beta",
+    "published_at":  "2026-12-31T15:30:05Z",
+    "release_notes":  "# iTV 0.1.72-beta\n\n## Trailer in Studio V2 auf Fire TV\n\nBei Filmen und Serien konnte in Studio V2 der Trailer zu hören sein, während rechts nur der Hintergrund zu sehen war. Jetzt ist das Video auch in „Studio 2 mit Raster“ sichtbar. Die weichen Übergänge am Bildrand bleiben erhalten.\n\niTV erkennt Fire-TV-Geräte automatisch. Die Korrektur greift bei allen drei Einstellungen der Fire-TV-Limits. Du musst dafür nichts umstellen.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.72-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.71-beta/iTV-v0.1.71-beta-armeabi-v7a.apk",
-                                          "sha256":  "0f9aa2df56f23f68bea1740cd473d0414592bf5ea2633885b57d974140f81546",
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.72-beta/iTV-v0.1.72-beta-armeabi-v7a.apk",
+                                          "sha256":  "cce4bee000dd735982ff21a34de858211c73516dd37bae2f2643a350af3d2c5a",
                                           "size_bytes":  35413009
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.71-beta/iTV-v0.1.71-beta-arm64-v8a.apk",
-                                        "sha256":  "acbc9d6320d27491bf6116cf8fc352331824d15df7786b045dbd1cc358c157f6",
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.72-beta/iTV-v0.1.72-beta-arm64-v8a.apk",
+                                        "sha256":  "c9d5c8b8c200be64d13c6a0a0882de1ea15105bab1a4ae29d9e9fa5c2b4413ea",
                                         "size_bytes":  40624969
                                     }
                   }
