@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.70-beta",
-    "version_code":  95,
+    "version_name":  "0.1.71-beta",
+    "version_code":  96,
     "minimum_sdk":  26,
-    "published_at":  "2026-12-28T14:59:30Z",
-    "release_notes":  "# iTV 0.1.70-beta\n\n## Episodenkarten für Serien\n\nDie neue Detailansicht zeigt bis zu drei vollständige Episodenkarten nebeneinander. Beim Blättern gleitet die gewählte Folge in die Mitte. Am Anfang und Ende der Staffel bleibt die Reihe am Rand stehen. Die Punkte darunter zeigen deine Position. Unter den Bildern der Besetzung stehen jetzt auch die Rollennamen, sofern sie verfügbar sind.\n\n## Detailansicht mit der Fernbedienung wechseln\n\nHalte **OK** auf einem Seriencover oder in einer geöffneten Serie gedrückt. Wähle mit **←** und **→** die gewünschte Detailansicht und bestätige mit **OK**. In der geöffneten Serie bleiben Staffel und Folge ausgewählt. Mit **Zurück** verwirfst du die Auswahl.\n\n## Sanftere Übergänge\n\nIn der **Posterliste** blenden Bild und Beschreibung beim Wechsel der Folge sanft über. Das bisherige Bild bleibt sichtbar, während das nächste lädt. Auch der Wechsel zwischen den Hauptbereichen ist animiert.\n\nDie Episodenkarten nutzen den ganzen Bildschirm mit einem eigenen Hintergrund. In der Google-TV-Navigation hat die Uhr mehr Abstand zum rechten Rand.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.70-beta",
+    "published_at":  "2026-12-31T14:46:21Z",
+    "release_notes":  "# iTV 0.1.71-beta\n\n## Fire TV erkennt die passenden Speicherlimits\n\nUnter **Einstellungen → Zwischenspeicher → Fire-TV-Limits** wählst du mit **←** und **→** zwischen **Automatisch**, **An** und **Aus**. Die Automatik aktiviert die Limits auf Fire-TV-Geräten. Deine Auswahl gilt für alle Profile auf diesem Gerät.\n\nMit aktiven Limits nutzt iTV bis zu 12 MB für den Bild-Cache und lädt weniger Bilder gleichzeitig. Bei knappem Speicher setzt die automatische Trailervorschau aus. Der Trailerplayer gibt nach acht Sekunden ohne Nutzung Speicher frei. Die Korrektur für Trailer mit Ton, aber ohne Bild bleibt auf Fire TV in allen drei Modi aktiv.\n\n## Schnellerer Start bei großen Mediatheken\n\nBeim Zurücksetzen der „Neu“-Markierungen und Speichern des Wiedergabefortschritts entfallen unnötige Änderungen am Suchindex. Das verkürzt insbesondere auf TV-Sticks die Wartezeit beim Aktualisieren der Filmliste.\n\n## Einrichtung per QR-Code\n\nAuf dem Handy kannst du den Fortschritt der ersten Synchronisierung verfolgen, nach einem Verbindungsabbruch den Status erneut prüfen oder die Einrichtung abschließen, während der Abgleich im Hintergrund weiterläuft.\n\n## Darstellung\n\nBei Neuinstallationen ist die Google-TV-Leiste voreingestellt. Bestehende Einstellungen bleiben erhalten. iTV liefert außerdem ein angepasstes App-Symbol für TV-Geräte. Fire OS kann die bisherige Kachel nach einem Update zwischenspeichern.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.71-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.70-beta/iTV-v0.1.70-beta-armeabi-v7a.apk",
-                                          "sha256":  "8a31b58dd97d8fec42ede309631c4449e3d328efc05a3c94285c5422f7971230",
-                                          "size_bytes":  35410285
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.71-beta/iTV-v0.1.71-beta-armeabi-v7a.apk",
+                                          "sha256":  "0f9aa2df56f23f68bea1740cd473d0414592bf5ea2633885b57d974140f81546",
+                                          "size_bytes":  35413009
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.70-beta/iTV-v0.1.70-beta-arm64-v8a.apk",
-                                        "sha256":  "f2f9813686846c26ad6b5c035a8c3ffda45858d9985fcaac21b0f404cd1f4894",
-                                        "size_bytes":  40622245
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.71-beta/iTV-v0.1.71-beta-arm64-v8a.apk",
+                                        "sha256":  "acbc9d6320d27491bf6116cf8fc352331824d15df7786b045dbd1cc358c157f6",
+                                        "size_bytes":  40624969
                                     }
                   }
 }
