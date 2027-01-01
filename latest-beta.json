@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.73-beta",
-    "version_code":  98,
+    "version_name":  "0.1.74-beta",
+    "version_code":  99,
     "minimum_sdk":  26,
-    "published_at":  "2027-01-01T14:37:04Z",
-    "release_notes":  "# iTV 0.1.73-beta\n\n## Filme und Serien\n\n- Große Kataloge werden in kleineren Blöcken verarbeitet. Das spart Speicher und beschleunigt den Wechsel zwischen Kategorien, besonders auf dem Fire TV Stick.\n- iTV merkt sich den Fortschritt pro Serie. Beim Abgleich kommen die aktuelle Serie, „Weiterschauen“ und deine vorgemerkten Serien zuerst dran.\n- Wenn du einen gerade abgeglichenen Bereich innerhalb von 45 Sekunden erneut öffnest, vermeidet iTV doppelte Anfragen. Du kannst jederzeit manuell aktualisieren.\n\n## Sync\n\n- Der neue Verlauf zeigt den Fortschritt einschließlich der Episoden, die Laufzeiten und die letzten 40 Ergebnisse pro Profil. Sobald genug Vergleichswerte vorliegen, siehst du auch die geschätzte Restzeit.\n- Du kannst den Sync pausieren, nach einem Neustart fortsetzen und fehlgeschlagene Aufgaben einzeln wiederholen.\n- Fehlen beim Anbieter ungewöhnlich viele Titel, behält iTV die bisherigen Einträge zunächst bei. Unter „Details“ kannst du die Änderungen prüfen. Die Markierung „Neu“ wird erst nach erfolgreicher Aktualisierung zurückgesetzt.\n\n## Bookmarks und Themes\n\n- In den Bookmarks siehst du die 4K-Kennzeichnung auf dem Cover und bei den Titelinfos. So lassen sich mehrere Fassungen leichter unterscheiden.\n- Beim Update ergänzt iTV fehlende Standard-Themes für Filme und Serien. Deine eigenen Varianten bleiben erhalten.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.73-beta",
+    "published_at":  "2027-01-01T20:15:40Z",
+    "release_notes":  "# iTV 0.1.74-beta\n\n## Kategorien für Filme und Serien\n\n- Unter „Einstellungen → Gestaltung → Kategorie Style“ stehen acht Ansichten zur Auswahl. Neben „Klassisch“ gibt es „Glass Sidebar“, „Smart Sidebar“, „Horizontal“, „Cinema Grid“, „Klassisch Plus“, „Smart Favoriten“ und „Smart Panorama“.\n- Du kannst den Stil auch direkt in der Kategorienleiste wechseln. Wähle das Zahnrad, drücke einmal nach unten und wechsle mit Links oder Rechts. Die Ansicht ändert sich sofort. iTV speichert die Auswahl pro Profil für Filme und Serien gemeinsam.\n- Beim Öffnen der Einstellungen bleibt die gewählte Smart-Leiste sichtbar.\n\n## Drei Ansichten im Detail\n\n- „Klassisch Plus“ zeigt die Anzahl der Titel rechts und markiert die Auswahl mit einem weißen Rahmen.\n- „Smart Favoriten“ zeigt angepinnte Kategorien und bis zu zwei zuletzt geöffnete Kategorien. Filme und Serien haben jeweils einen eigenen Verlauf.\n- „Smart Panorama“ zeigt Genrebilder und die Anzahl neuer Titel pro Kategorie.\n\n## 4K auf dem Cover\n\nIn den Bookmarks steht das 4K-Symbol jetzt neben der Bewertung oder den Statussymbolen. Auch auf schmalen Covern bleibt die Zeile zusammen.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.74-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.73-beta/iTV-v0.1.73-beta-armeabi-v7a.apk",
-                                          "sha256":  "4ed48ed68c66677773d41ebbe1a15e5d1a0226e7db3799bd2c9474f1e29a1e60",
-                                          "size_bytes":  35445777
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.74-beta/iTV-v0.1.74-beta-armeabi-v7a.apk",
+                                          "sha256":  "3b5416dad0bc6b0fb8f93119e34b69e3eeb67d3ee04d764146b89b307a411d89",
+                                          "size_bytes":  38106397
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.73-beta/iTV-v0.1.73-beta-arm64-v8a.apk",
-                                        "sha256":  "15541a0ad1175ba37506569e1ca40802b1de8af84843248284b0c7d03bf3696e",
-                                        "size_bytes":  40657737
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.74-beta/iTV-v0.1.74-beta-arm64-v8a.apk",
+                                        "sha256":  "52ed0eceea68be46fddd2c80508453c864ba7a4bd4e0ec4813388326a77542d7",
+                                        "size_bytes":  43318357
                                     }
                   }
 }
