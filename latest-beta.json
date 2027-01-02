@@ -2,22 +2,22 @@
     "schema_version":  1,
     "channel":  "beta",
     "package_name":  "com.welove.itv",
-    "version_name":  "0.1.74-beta",
-    "version_code":  99,
+    "version_name":  "0.1.75-beta",
+    "version_code":  100,
     "minimum_sdk":  26,
-    "published_at":  "2027-01-01T20:15:40Z",
-    "release_notes":  "# iTV 0.1.74-beta\n\n## Kategorien für Filme und Serien\n\n- Unter „Einstellungen → Gestaltung → Kategorie Style“ stehen acht Ansichten zur Auswahl. Neben „Klassisch“ gibt es „Glass Sidebar“, „Smart Sidebar“, „Horizontal“, „Cinema Grid“, „Klassisch Plus“, „Smart Favoriten“ und „Smart Panorama“.\n- Du kannst den Stil auch direkt in der Kategorienleiste wechseln. Wähle das Zahnrad, drücke einmal nach unten und wechsle mit Links oder Rechts. Die Ansicht ändert sich sofort. iTV speichert die Auswahl pro Profil für Filme und Serien gemeinsam.\n- Beim Öffnen der Einstellungen bleibt die gewählte Smart-Leiste sichtbar.\n\n## Drei Ansichten im Detail\n\n- „Klassisch Plus“ zeigt die Anzahl der Titel rechts und markiert die Auswahl mit einem weißen Rahmen.\n- „Smart Favoriten“ zeigt angepinnte Kategorien und bis zu zwei zuletzt geöffnete Kategorien. Filme und Serien haben jeweils einen eigenen Verlauf.\n- „Smart Panorama“ zeigt Genrebilder und die Anzahl neuer Titel pro Kategorie.\n\n## 4K auf dem Cover\n\nIn den Bookmarks steht das 4K-Symbol jetzt neben der Bewertung oder den Statussymbolen. Auch auf schmalen Covern bleibt die Zeile zusammen.\n",
-    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.74-beta",
+    "published_at":  "2027-01-02T12:36:32Z",
+    "release_notes":  "# iTV 0.1.75-beta\n\n## Bilder für Filme, Serien und Live-TV\n\niTV lädt Bilder jetzt mit Coil 3.7.0. Cover, Hintergründe, Senderlogos und Profilbilder nutzen weiterhin die eingestellten Speichergrenzen. Die speziellen Grenzen für Fire TV bleiben erhalten.\n\n## Kategorien für Filme und Serien\n\n- Unter „Einstellungen → Gestaltung → Kategorie Style“ stehen zwei weitere Ansichten zur Auswahl. „Fokus“ zeigt ein breites Bild für die markierte Kategorie. „Coverstapel“ zeigt bis zu drei Titel aus jeder Kategorie.\n- Im Dialog „Kategorien aktualisiert“ sind neue und umbenannte Kategorien vorausgewählt. Du kannst einzelne Schalter ausschalten, bevor du auf „Übernehmen“ gehst.\n- Bei einer Umbenennung siehst du den alten und den neuen Namen. Die Auswahl wird auch in „Kategorien verwalten“ übernommen.\n",
+    "release_url":  "https://github.com/einfall/vodi-releases/releases/tag/v0.1.75-beta",
     "artifacts":  {
                       "armeabi-v7a":  {
-                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.74-beta/iTV-v0.1.74-beta-armeabi-v7a.apk",
-                                          "sha256":  "3b5416dad0bc6b0fb8f93119e34b69e3eeb67d3ee04d764146b89b307a411d89",
-                                          "size_bytes":  38106397
+                                          "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.75-beta/iTV-v0.1.75-beta-armeabi-v7a.apk",
+                                          "sha256":  "a98eb2597864256382199b9325ecf20ab7284a7b5b69d1a31d51a8d422666602",
+                                          "size_bytes":  50583104
                                       },
                       "arm64-v8a":  {
-                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.74-beta/iTV-v0.1.74-beta-arm64-v8a.apk",
-                                        "sha256":  "52ed0eceea68be46fddd2c80508453c864ba7a4bd4e0ec4813388326a77542d7",
-                                        "size_bytes":  43318357
+                                        "url":  "https://github.com/einfall/vodi-releases/releases/download/v0.1.75-beta/iTV-v0.1.75-beta-arm64-v8a.apk",
+                                        "sha256":  "3338e40993e26c547fd093317da693724af786777e912201ec01a6014ebdf6ce",
+                                        "size_bytes":  61365624
                                     }
                   }
 }
